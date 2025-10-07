@@ -2,6 +2,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "lint": "next lint",
+    "lint:fix": "next lint --fix .",
     "build": "next build",
     "start": "next start"
   },
